@@ -1,8 +1,8 @@
 # trim-php
 
-[![NPM version][npm-image]][npm-url] [![Downloads][downloads-image]][npm-url] [![Build Status][travis-image]][travis-url] [![AppVeyor Build Status][appveyor-image]][appveyor-url]
+[![NPM version][npm-image]][npm-url] [![Downloads][downloads-image]][npm-url]
 
-Strip whitespace (or other characters) of a string.
+Strip whitespace (or other characters) from the beginning and end of a string, like PHP's `trim`, `ltrim` and `rtrim`.
 
 ## Install
 
@@ -129,6 +129,19 @@ console.log('With trimPhp: ', new trimPhp().trim(str));
 | str        | String |    Yes   | Specifies the string to check.                        |
 | charList   | String |    No    | Specifies which characters to remove from the string. |
 
+### charList
+
+- **Default:** the same characters as PHP (space, `\n`, `\r`, `\t`, `\v`, `\0`) plus form feed and the Unicode spaces, such as the non-breaking space.
+- **Your own list:** every character is taken literally, including `-`, `^`, `]`, `.` and `\`.
+- **Ranges:** as in PHP, `..` between two characters adds the whole range, for example `a..z` or `0..9`.
+
+```javascript
+const trimPhp = require('trim-php').default;
+
+new trimPhp().trim('123abc456', '0..9'); // 'abc'
+new trimPhp().trim('--abc--', '-'); // 'abc'
+```
+
 ## Return
 
 Returns the modified string.
@@ -140,9 +153,3 @@ This package is tested with the `Node.js` and `React` Application.
 [npm-image]: https://img.shields.io/npm/v/trim-php.svg
 [npm-url]: https://www.npmjs.com/package/trim-php
 [downloads-image]: https://img.shields.io/npm/dm/trim-php.svg
-
-[travis-image]: https://img.shields.io/travis/com/samiahmedsiddiqui/trim-php.svg?label=travis-ci
-[travis-url]: https://travis-ci.com/samiahmedsiddiqui/trim-php
-
-[appveyor-url]: https://ci.appveyor.com/project/samiahmedsiddiqui/trim-php
-[appveyor-image]: https://img.shields.io/appveyor/ci/samiahmedsiddiqui/trim-php.svg?label=appveyor
