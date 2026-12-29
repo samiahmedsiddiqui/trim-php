@@ -1,0 +1,23 @@
+{
+	"name": "trim-php",
+	"platform": "npm",
+	"description": "Strip whitespace (or other characters) from the beginning and end of a string, like PHP's trim, ltrim and rtrim.",
+	"tagline": "PHP's trim, ltrim and rtrim for JavaScript",
+	"author": {
+		"name": "TrunkCode",
+		"url": "https://www.trunkcode.com/"
+	},
+	"homepage": "https://www.trunkcode.com/products/trim-php/",
+	"topics": [
+		"npm-package",
+		"trim",
+		"ltrim",
+		"rtrim",
+		"trimphp",
+		"php",
+		"strip",
+		"whitespace",
+		"characters"
+	],
+	"license": "MIT"
+}

@@ -6,7 +6,7 @@
   "files": [
     "LICENSE",
     "index.js",
-    "test/runkitExample.js",
+    "runkitExample.js",
     "types/index.d.ts"
   ],
   "scripts": {
@@ -39,7 +39,7 @@
     "url": "https://github.com/samiahmedsiddiqui/trim-php/issues"
   },
   "homepage": "https://www.trunkcode.com/products/trim-php/",
-  "runkitExampleFilename": "test/runkitExample.js",
+  "runkitExampleFilename": "runkitExample.js",
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@types/node": "20.19.43",
