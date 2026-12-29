@@ -1,7 +1,7 @@
 {
   "name": "trim-php",
-  "version": "2.0.0",
-  "description": "Strip whitespace (or other characters) of a string.",
+  "version": "2.1.0",
+  "description": "Strip whitespace (or other characters) from the beginning and end of a string, like PHP's trim, ltrim and rtrim.",
   "main": "index.js",
   "files": [
     "LICENSE",
@@ -11,34 +11,46 @@
   ],
   "scripts": {
     "build": "rm -f index.js && tsc",
-    "lint": "eslint . --ext .ts",
-    "test": "npm run build && node test/all.js"
+    "lint": "eslint .",
+    "test": "npm run build && node --test test/all.js && tsd",
+    "test:tsd": "tsd",
+    "prepublishOnly": "npm test"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/samiahmedsiddiqui/trim-php.git"
+    "url": "git+https://github.com/samiahmedsiddiqui/trim-php.git"
   },
   "keywords": [
     "trim",
+    "ltrim",
+    "rtrim",
     "trimPhp",
-    "lTrim",
-    "rTrim",
-    "php"
+    "php",
+    "strip",
+    "whitespace",
+    "characters"
   ],
-  "author": "Sami Ahmed Siddiqui <sami.siddiqui@yasglobal.com> (https://www.yasglobal.com/)",
+  "author": {
+    "name": "TrunkCode",
+    "url": "https://www.trunkcode.com/"
+  },
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/samiahmedsiddiqui/trim-php/issues"
   },
-  "homepage": "https://github.com/samiahmedsiddiqui/trim-php#readme",
+  "homepage": "https://www.trunkcode.com/products/trim-php/",
   "runkitExampleFilename": "test/runkitExample.js",
   "devDependencies": {
-    "@types/node": "^15.0.0",
-    "@typescript-eslint/eslint-plugin": "^4.20.0",
-    "@typescript-eslint/parser": "^4.20.0",
-    "eslint": "^7.23.0",
-    "tsd": "^0.14.0",
-    "typescript": "^4.2.3"
+    "@eslint/js": "10.0.1",
+    "@types/node": "20.19.43",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "tsd": "0.33.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.79.0"
   },
-  "types": "types/index.d.ts"
+  "types": "types/index.d.ts",
+  "engines": {
+    "node": ">=18"
+  }
 }
