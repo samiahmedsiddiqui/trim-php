@@ -11,6 +11,7 @@
   ],
   "scripts": {
     "build": "rm -f index.js && tsc",
+    "prepack": "npm run build",
     "lint": "eslint .",
     "test": "npm run build && node --test test/all.js && tsd",
     "test:tsd": "tsd",
